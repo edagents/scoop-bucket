@@ -1,0 +1,17 @@
+{
+    "version": "0.2.0",
+    "description": "Eda, a coding agent for your terminal and your editor",
+    "homepage": "https://github.com/edagents/ed",
+    "license": "MIT|Apache-2.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/edagents/ed/releases/download/cli-v0.2.0/eda-windows-x64.zip",
+            "hash": "3bfa86f3fe32eab1b187ce10596edbce8598ee0090c867ef5995a166600d86f8"
+        },
+        "arm64": {
+            "url": "https://github.com/edagents/ed/releases/download/cli-v0.2.0/eda-windows-arm64.zip",
+            "hash": "c02e0f55b02c30530d92449694dd256e387758e4052d4f3b2928a77925d28236"
+        }
+    },
+    "bin": "eda.exe"
+}
